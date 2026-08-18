@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://pler1010.github.io/sitemap.xml
