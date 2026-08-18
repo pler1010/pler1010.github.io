@@ -24,17 +24,16 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am **Junkai Guo (郭军凯)**, a computer science student interested in building reliable and efficient software systems. My current interests include **program analysis**, **compiler construction**, and **high-performance computing**.
+I am **Junkai Guo (郭军凯)**, a computer science student interested in building reliable and efficient software systems. My current interests include **program analysis**, **compositional verification**, and **AI compilers**.
 
 I studied Computer Science at **Nankai University**, where I ranked **1st out of 143 students**. I have been recommended for graduate study at the **School of Computer Science, Peking University**.
 
-My work spans deterministic and probabilistic program analysis, data-race analysis, compiler backends, and performance-oriented systems programming. I also enjoy algorithmic problem solving and competitive programming.
+My work primarily focuses on probabilistic program analysis. I also enjoy algorithmic problem solving and competitive programming.
 
 ## Research interests
 
 - Program analysis and software reliability
 - Compilers and programming languages
-- High-performance and parallel computing
 - LLM-assisted software engineering
 
 ## Selected honors
@@ -52,7 +51,3 @@ B.E. in Computer Science, Sep. 2022 - 2026 · Overall rank: 1/143
 
 **Peking University**, School of Computer Science  
 Recommended for graduate study
-
-## A note on this page
-
-The profile photo and publication list are intentionally left open for future updates.

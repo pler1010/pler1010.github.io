@@ -2,7 +2,7 @@
 layout: page
 title: Market Data Systems Engineering
 description: Engineering improvements for a trading-system market-data derivative library.
-importance: 4
+importance: 3
 category: systems
 ---
 
