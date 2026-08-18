@@ -1,4 +1,5 @@
 name: Render a CV
+
 on:
   push:
     branches:
@@ -9,50 +10,67 @@ on:
       - "assets/rendercv/design.yaml"
       - "assets/rendercv/locale.yaml"
       - "assets/rendercv/settings.yaml"
+      - ".github/workflows/render-cv.yml"
   workflow_call:
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   rendercv:
     name: RenderCV
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Check whether RenderCV configuration is present
+        id: rendercv_config
+        shell: bash
+        run: |
+          settings=$(find assets/rendercv -maxdepth 1 -type f \( -name "settings.yaml" -o -name "settings.yml" \) -print -quit 2>/dev/null || true)
+          if [[ -n "$settings" ]]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::assets/rendercv/settings.yaml is not included; skipping optional PDF CV generation."
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.rendercv_config.outputs.available == 'true'
         with:
           python-version: "3.12"
+
       - name: Install RenderCV
-        run: |
-          pip install -r requirements.txt
+        if: steps.rendercv_config.outputs.available == 'true'
+        run: pip install -r requirements.txt
+
       - name: RenderCV
+        if: steps.rendercv_config.outputs.available == 'true'
+        shell: bash
         run: |
-          cv_file=$(find _data  -maxdepth 1 -type f \( -name "cv.yaml" -o -name "cv.yml" \))
-          if [ -z "$cv_file" ]; then
-            echo "No cv.yml file found!"
-            exit 1
-          fi
-          rendercv_dir=$(find assets -maxdepth 1 -type d -name "rendercv")
-          if [ -z "$rendercv_dir" ]; then
-            echo "No RenderCV config directory found!"
-            exit 1
-          fi
-          settings=$(find $rendercv_dir -maxdepth 1 -type f \( -name "settings.yaml" -o -name "settings.yml" \))
-          if [ -z "$settings" ]; then
-            echo "Missing RenderCV config file!"
-            exit 1
-          fi
-          rendercv render $cv_file --settings $settings
-          rm assets/rendercv/rendercv_output/*.typ
+          cv_file=$(find _data -maxdepth 1 -type f \( -name "cv.yaml" -o -name "cv.yml" \) -print -quit)
+          settings=$(find assets/rendercv -maxdepth 1 -type f \( -name "settings.yaml" -o -name "settings.yml" \) -print -quit)
+          rendercv render "$cv_file" --settings "$settings"
+          rm -f assets/rendercv/rendercv_output/*.typ
+
       - name: Upload rendercv_output as an artifact
+        if: steps.rendercv_config.outputs.available == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: RenderCV Output
           path: assets/rendercv/rendercv_output
+
       - name: Push the changes
+        if: steps.rendercv_config.outputs.available == 'true'
+        shell: bash
         run: |
           git config --global user.name "${{ github.actor }}"
           git config --global user.email "${{ github.actor }}@users.noreply.github.com"
           git add -A
-          git commit -m "chore: render the latest CV"
-          git push
+          if git diff --cached --quiet; then
+            echo "RenderCV output is already up to date."
+          else
+            git commit -m "chore: render the latest CV"
+            git push
+          fi
