@@ -24,17 +24,19 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am **Junkai Guo (郭军凯)**, a computer science student interested in building reliable and efficient software systems. My current interests include **program analysis**, **compositional verification**, and **AI compilers**.
+I am **Junkai Guo (郭军凯)**, a student in Computer Science and Technology. My current research interests primarily include **program analysis**, **compositional verification**, and **AI compilers**.
 
-I studied Computer Science at **Nankai University**, where I ranked **1st out of 143 students**. I have been recommended for graduate study at the **School of Computer Science, Peking University**.
+I am currently pursuing a Ph.D. in Computer Science and Technology at **Peking University**, advised by Xin Zhang.
 
-My work primarily focuses on probabilistic program analysis. I also enjoy algorithmic problem solving and competitive programming.
+I completed my undergraduate studies in Computer Science and Technology at **Nankai University**, where I ranked **1st out of 143 students** in comprehensive evaluation.
+
+My work primarily focuses on probabilistic program analysis. I also enjoy algorithmic programming contests and participated in multiple ICPC regional contests and EC Finals during my undergraduate studies.
 
 ## Research interests
 
 - Program analysis and software reliability
 - Compilers and programming languages
-- LLM-assisted software engineering
+- LLM-assisted software analysis and verification
 
 ## Selected honors
 
@@ -46,8 +48,8 @@ My work primarily focuses on probabilistic program analysis. I also enjoy algori
 
 ## Education
 
-**Nankai University**, College of Computer Science  
-B.E. in Computer Science, Sep. 2022 - 2026 · Overall rank: 1/143
+[**Nankai University**](https://en.nankai.edu.cn/), [College of Computer Science](https://cc.nankai.edu.cn/)<br>
+B.E. in Computer Science and Technology, Sep. 2022 – Jun. 2026 · Comprehensive evaluation rank: 1/143
 
-**Peking University**, School of Computer Science  
-Recommended for graduate study
+[**Peking University**](https://english.pku.edu.cn/), [School of Electronics Engineering and Computer Science](https://eecs.pku.edu.cn/en/), [School of Computer Science](https://cs.pku.edu.cn/English/Home.htm), [Programming Languages Lab](https://pl.cs.pku.edu.cn/en/)<br>
+Ph.D. in Computer Science and Technology, Sep. 2026 – present

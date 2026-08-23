@@ -4,19 +4,19 @@ permalink: /zh/cv/
 title: 简历
 lang: zh-CN
 nav: false
-description: 郭俊凯的个人简历。
+description: 郭军凯的个人简历。
 ---
 
-[下载英文简历（PDF）]({{ '/assets/pdf/Junkai_Guo_CV.pdf' | relative_url }}){: .btn .btn-primary }
+[下载简历（PDF）]({{ '/assets/pdf/Junkai_Guo_CV.pdf' | relative_url }}){: .btn .btn-primary }
 
 ## 教育经历
 
 - **南开大学**，计算机学院——计算机科学与技术学士，2022–2026；综合排名 1/143。
-- **北京大学**，计算机学院——已推免攻读研究生。
+- **北京大学**，计算机学院——计算机科学与技术博士。
 
 ## 技术兴趣
 
-程序分析、编译器、高性能计算、C++、Python、RISC-V 和 Datalog。
+程序分析、编译器、高性能计算、C++、Python、OCaml、RISC-V 和 Datalog。
 
 ## 主要经历与荣誉
 

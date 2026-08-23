@@ -1,12 +1,12 @@
 ---
 layout: page
 title: Program Analysis for Cangjie
-description: Data-race analysis for a domestic programming-language toolchain.
+description: A program-analysis framework combining logical and probabilistic reasoning for a domestic programming language.
 importance: 2
 category: research
 lang: en
 ---
 
-As part of a Huawei enterprise project, I helped build a data-race analysis pipeline for the Cangjie programming language.
+As part of a Huawei enterprise project, I contributed to developing a program-analysis framework for a domestic programming language that combines logical and probabilistic reasoning.
 
-The work included extracting frontend predicates from the compiler, implementing analyses in Datalog, evaluating third-party libraries, and integrating the analysis with surrounding components.
+I implemented a data-race analysis using this framework to evaluate its effectiveness. My work included extracting frontend predicates from the compiler, implementing the analysis in Datalog, evaluating it on third-party libraries, and integrating the analysis module with surrounding components.

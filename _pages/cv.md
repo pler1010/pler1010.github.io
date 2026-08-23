@@ -7,16 +7,16 @@ nav_order: 4
 description: Curriculum vitae of Junkai Guo.
 ---
 
-[Download my CV (PDF)]({{ '/assets/pdf/Junkai_Guo_CV.pdf' | relative_url }}){: .btn .btn-primary }
+[Download CV (PDF)]({{ '/assets/pdf/Junkai_Guo_CV.pdf' | relative_url }}){: .btn .btn-primary }
 
 ## Education
 
-- **Nankai University**, College of Computer Science — B.E. in Computer Science, 2022-2026; overall rank 1/143.
-- **Peking University**, School of Computer Science — recommended for graduate study.
+- **Nankai University**, College of Computer Science — B.E. in Computer Science and Technology, 2022–2026; comprehensive evaluation rank 1/143.
+- **Peking University**, School of Computer Science — Ph.D. in Computer Science and Technology.
 
 ## Technical interests
 
-Program analysis, compilers, high-performance computing, C++, Python, RISC-V, and Datalog.
+Program analysis, compilers, high-performance computing, C++, Python, OCaml, RISC-V, and Datalog.
 
 ## Highlights
 
