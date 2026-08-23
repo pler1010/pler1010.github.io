@@ -4,6 +4,7 @@ title: Program Analysis for Cangjie
 description: Data-race analysis for a domestic programming-language toolchain.
 importance: 2
 category: research
+lang: en
 ---
 
 As part of a Huawei enterprise project, I helped build a data-race analysis pipeline for the Cangjie programming language.

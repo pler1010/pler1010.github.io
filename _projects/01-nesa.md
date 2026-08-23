@@ -4,6 +4,7 @@ title: NESA Framework
 description: Combining deterministic and uncertain evidence for program analysis.
 importance: 1
 category: research
+lang: en
 ---
 
 NESA is a program-analysis framework that combines deterministic information with uncertain information derived from large language models.

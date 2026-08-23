@@ -6,7 +6,7 @@ subtitle: Program Analysis · Compilers · High-Performance Computing
 
 profile:
   align: right
-  image:
+  image: profile.jpg
   image_circular: false
   more_info:
 
