@@ -62,17 +62,18 @@
   if (brand) brand.href = withBaseUrl(language === "zh" ? "/zh/" : "/");
 
   const item = document.createElement("li");
-  item.className = "nav-item";
+  item.className = "nav-item language-toggle-item";
   const button = document.createElement("button");
   button.type = "button";
-  button.className = "nav-link";
-  button.textContent = language === "zh" ? "EN" : "ZH";
+  button.className = "nav-link language-toggle";
+  const icon = document.createElement("i");
+  icon.className = "fa-solid fa-language";
+  icon.setAttribute("aria-hidden", "true");
+  const label = document.createElement("span");
+  label.textContent = language === "zh" ? "EN" : "ZH";
+  button.append(icon, label);
   button.title = language === "zh" ? "Switch to English" : "切换到中文";
   button.setAttribute("aria-label", button.title);
-  button.style.background = "none";
-  button.style.border = "0";
-  button.style.cursor = "pointer";
-  button.style.whiteSpace = "nowrap";
   button.addEventListener("click", () => {
     const nextLanguage = language === "zh" ? "en" : "zh";
     localStorage.setItem(storageKey, nextLanguage);
@@ -83,4 +84,50 @@
 
   const themeToggle = navbar.querySelector(".toggle-container");
   navbar.insertBefore(item, themeToggle || null);
+
+  const style = document.createElement("style");
+  style.textContent = `
+    .language-toggle-item {
+      display: flex;
+      align-items: center;
+      margin-inline: 0.3rem;
+    }
+
+    .language-toggle {
+      display: inline-flex !important;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.2rem 0.48rem !important;
+      border: 1px solid var(--global-theme-color) !important;
+      border-radius: 0.4rem;
+      background: transparent;
+      color: var(--global-theme-color) !important;
+      font-size: 0.75rem;
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+    }
+
+    .language-toggle:hover,
+    .language-toggle:focus-visible {
+      background-color: var(--global-theme-color);
+      color: var(--global-bg-color) !important;
+      text-decoration: none;
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--global-theme-color) 22%, transparent);
+    }
+
+    .language-toggle:focus-visible {
+      outline: none;
+    }
+
+    @media (max-width: 575.98px) {
+      .language-toggle-item {
+        margin: 0.35rem 0;
+      }
+    }
+  `;
+  document.head.append(style);
 })();
